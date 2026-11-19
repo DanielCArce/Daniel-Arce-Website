@@ -1,46 +1,51 @@
-# Daniel Arce - Fractional CFO, Senior Accountant & Senior Software Engineer
+# Daniel Arce — Fractional CFO, Senior Accountant & Senior Software Engineer
 
-> Daniel Arce es un consultor profesional solopreneur en Costa Rica que combina más de 10 años de experiencia en desarrollo de software full stack con práctica contable y financiera avanzada. Opera bajo la marca 30th Opps, ofreciendo servicios de Fractional CFO, contabilidad senior y arquitectura de software para pymes.
+> Daniel Campos Arce es un consultor solopreneur con base en Costa Rica que integra más de 10 años de ingeniería de software full stack con práctica contable y financiera avanzada. Opera bajo la marca 30th Opps, brindando servicios nearshore y remotos de Fractional CFO, contabilidad operativa y arquitectura de software para empresas en Costa Rica, Estados Unidos y Latinoamérica.
 
-## Resumen Ejecutivo
-- **Ubicación Principal:** San Isidro, Heredia, Costa Rica.
+## Perfil y Alcance
+
+- **Ubicación Base:** Costa Rica (zona horaria CST / UTC-6, alineada con EE. UU. y LATAM).
 - **Marca Comercial:** 30th Opps.
-- **Cobertura Contable:** Todo el territorio de Costa Rica (operación remota y presencial).
-- **Cobertura Software:** Global / Remoto sin restricción geográfica.
-- **Áreas de Especialidad:** Finanzas corporativas, contabilidad fiscal costarricense, desarrollo de software a medida, ERPs propietarios y arquitectura cloud.
-- **Idiomas:** Español (Nativo), Inglés (B2+).
+- **Modelo de Entrega:** Nearshore & Remoto internacional (EE. UU., Latinoamérica y operación local/remota en Costa Rica).
+- **Cobertura Contable y Financiera:** Contabilidad operativa, cierres, control financiero y reporting bajo estándares internacionales (NIIF / IFRS) para empresas en Costa Rica, EE. UU. y LATAM, articulando con firmas o profesionales locales cuando se requiere firma o trámite tributario/legal específico de cada jurisdicción.
+- **Cobertura de Software e Ingeniería:** Global / Nearshore (equipos y clientes en EE. UU., LATAM y Costa Rica).
+- **Idiomas:** Español (Nativo) e Inglés (B2+ / comunicación profesional).
 
 ## Servicios Principales
 
-### 1. Fractional CFO & Consultoría Financiera
-- Modelado de costos de servicios y análisis de capacidad/eficiencia.
-- Planeación financiera, presupuestos y proyecciones de flujo de caja.
-- Reconciliaciones complejas, análisis de margen y rentabilidad por cliente o producto.
-- Estructuración de operaciones bajo el marco corporativo y fiscal costarricense.
+### 1. Fractional CFO & Consultoría Financiera (Nearshore & Local)
+- Planeación financiera, presupuestos, proyecciones de flujo de caja y control presupuestario.
+- Modelado de costos de servicios/producción, análisis de capacidad y rentabilidad por cliente, proyecto o línea de negocio.
+- Reconciliaciones complejas, limpieza de contabilidades atrasadas y reporting gerencial/financiero para juntas o inversionistas.
+- Estructuración financiera y operativa para empresas locales e internacionales.
 
-### 2. Contabilidad Senior & Cumplimiento Fiscal (Costa Rica)
-- Operación contable integral: Cuentas por Cobrar (CxC), Cuentas por Pagar (CxP), planillas (CCSS e INS) y cesantías.
-- Declaraciones tributarias (IVA, Impuesto sobre la Renta - Ley 7092).
-- Regímenes fiscales: Régimen General, Régimen Simplificado y Zonas Francas.
-- Facturación electrónica (versión 4.4) e importaciones.
-- Dominio de software contable: QuickBooks Online, Excel avanzado (LAMBDA, MAP, REDUCE) y Odoo.
+### 2. Contabilidad Operativa Nearshore & Cumplimiento Fiscal
+- **Operación Contable Internacional (EE. UU., LATAM y CR):** Ciclo contable completo, Cuentas por Cobrar (CxC), Cuentas por Pagar (CxP), conciliaciones bancarias/tarjetas, cierres mensuales y estados financieros bajo NIIF para Pymes.
+- **Coordinación Tributaria Jurisdiccional:** Preparación de insumos contables auditables y coordinación directa con CPAs, contadores colegiados o asesores fiscales locales en cada país para declaraciones e impuestos específicos.
+- **Especialización Tributaria y Laboral en Costa Rica:** Planillas y cargas sociales (CCSS, INS, aguinaldo, cesantía y retenciones salariales), declaraciones ante Hacienda (IVA D-104, Impuesto sobre la Renta Ley 7092), Facturación Electrónica (v4.4), costeo de importaciones, Régimen General, Régimen Simplificado y Zonas Francas.
+- **Herramientas Contables:** QuickBooks Online, Odoo y Excel avanzado.
 
-### 3. Ingeniería de Software & Arquitectura Cloud (Remoto)
-- **Stack Principal:** .NET / C#, Node.js, TypeScript / JavaScript, React, React Native, PHP, Java.
-- **Bases de Datos:** SQL Server, PostgreSQL, MongoDB.
-- **Infraestructura & Cloud:** Microsoft Azure (App Services, Service Bus, VNet, CORS), AWS, Docker, Kubernetes, Terraform.
-- **Desarrollo de ERPs Propietarios:**
-  - ERP Contable y Financiero.
-  - ERP de Gestión de Recursos Humanos (HR).
-  - ERP Contable para Régimen Simplificado.
-- **Ecosistema Microsoft 365 & Low-Code:** Power Apps, SharePoint Online, Teams y optimización con IA.
+### 3. Ingeniería de Software Nearshore, Automatización & Cloud
+- **Stack & Arquitectura:** .NET / C#, Node.js, TypeScript, React, React Native, SQL Server, PostgreSQL y MongoDB.
+- **Cloud & DevOps:** Microsoft Azure, AWS, Docker, Kubernetes e infraestructura como código (Terraform).
+- **ERPs Propietarios:** ERP Contable y Financiero, ERP de Recursos Humanos y ERP Contable para Régimen Simplificado.
+- **Integraciones & Automatización:** Ingesta automática de XML/comprobantes electrónicos, integraciones bancarias/APIs, automatización financiera y soluciones en Microsoft 365 (Power Apps y SharePoint).
 
-## Publicaciones y Análisis
-- [Análisis de Regulación SINPE Móvil y Decreto 45953-H](https://www.danielcarce.com)
+## Artículos y Guías Técnicas
+
+- [Automatización de procesos para pymes en Costa Rica](https://www.danielcarce.com/blog/automatizacion-de-procesos-para-pymes-costa-rica/): Costo real de las tareas manuales en contabilidad, planilla y conciliaciones, y cómo automatizarlas.
+- [Registro de números de SINPE Móvil ante Hacienda (Decreto 45953-H)](https://www.danielcarce.com/blog/Registro-SINPE-Movil-HaciendaCR/): Alcance regulatorio, obligaciones fiscales y control para comercios y pymes en Costa Rica.
+- [Declaración de Renta 2026 en Costa Rica](https://www.danielcarce.com/blog/Detalles-Para-Renta-Costa-Rica-2026/): Puntos críticos de revisión contable y tributaria antes del cierre fiscal.
+- [La NIIF 18 en Costa Rica](https://www.danielcarce.com/blog/NIIF-18-en-Costa-Rica): Implicaciones en la presentación y estructura de los estados financieros.
+- [Precios de Transferencia en Costa Rica](https://www.danielcarce.com/blog/Precios-Transferencia-CR/): Lineamientos según la normativa del Ministerio de Hacienda.
+- [Contabilidad para Pymes y Rentabilidad Real](https://www.danielcarce.com/blog/Contabilidad-Para-Pymes/): Cómo medir márgenes reales y evitar decisiones con información financiera incompleta.
+- [Cómo empezar y formalizar un negocio en Costa Rica](https://www.danielcarce.com/blog/empezar-negocio-y-formalizar-en-costa-rica/): Pasos legales, tributarios y operativos iniciales.
 
 ## Contacto Directo & Canales Oficiales
-- **Sitio Web:** [danielcarce.com](https://www.danielcarce.com)
+
+- **Sitio Web:** [www.danielcarce.com](https://www.danielcarce.com/)
+- **Correo Electrónico:** advices@danielcarce.com
 - **WhatsApp:** [+506 6485-7937](https://wa.me/50664857937)
-- **Llamadas Directas:** +506 8681-3736
+- **Teléfono:** +506 8681-3736
 - **LinkedIn:** [linkedin.com/in/danielcarce](https://www.linkedin.com/in/danielcarce)
 - **Instagram:** [@30thopps](https://www.instagram.com/30thopps)
