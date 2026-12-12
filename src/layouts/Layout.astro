@@ -8,156 +8,410 @@ const schema = {
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "WebSite",
+      "@id": "https://www.danielcarce.com/#website",
+      url: "https://www.danielcarce.com",
+      name: "Daniel Arce | Software Engineer & Contador Privado",
+      description:
+        "Ingeniería de software y contabilidad en un solo profesional: ERPs, automatización, facturación electrónica, Fractional CFO y planificación fiscal para PYMES en Costa Rica.",
+      inLanguage: "es-CR",
+      publisher: { "@id": "https://www.danielcarce.com/#service" },
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.danielcarce.com/#webpage",
+      url: "https://www.danielcarce.com",
+      name: "Software Engineer + Contador Privado para PYMES en Costa Rica",
+      isPartOf: { "@id": "https://www.danielcarce.com/#website" },
+      about: { "@id": "https://www.danielcarce.com/#person" },
+      primaryImageOfPage: "https://danielcarce.com/og-image.png",
+      inLanguage: "es-CR",
+    },
+    {
       "@type": "Person",
       "@id": "https://www.danielcarce.com/#person",
-      "name": "Daniel Arce",
-      "url": "https://www.danielcarce.com",
-      "jobTitle": [
+      name: "Daniel Arce",
+      url: "https://www.danielcarce.com",
+      email: "mailto:advices@danielcarce.com",
+      image: "https://danielcarce.com/og-image.png",
+      nationality: { "@type": "Country", name: "Costa Rica" },
+      homeLocation: {
+        "@type": "Place",
+        address: {
+          "@type": "PostalAddress",
+          addressLocality: "Heredia",
+          addressRegion: "Heredia",
+          addressCountry: "CR",
+        },
+      },
+      jobTitle: [
         "Senior Software Engineer",
         "Contador Privado",
-        "Private Accountant",
         "Fractional CFO",
-        "Desarrollador de Software",
-        "Consultor Tecnológico y Financiero",
-        "Arquitecto de Software"
+        "Arquitecto de Software",
+        "Planificador Fiscal",
       ],
-      "description": "Consultor integral y Fractional CFO para PYMES en Costa Rica. Experto en la intersección de infraestructura tecnológica avanzada, desarrollo de software y precisión financiera y contable.",
-      "sameAs": [
+      description:
+        "Software Engineer (full stack desde 2012) y Contador con título técnico en Contabilidad y Finanzas. Combino ambas disciplinas para construir sistemas que cumplen con Hacienda, la CCSS y las NIIF, y que automatizan la operación contable de las PYMES costarricenses.",
+      hasOccupation: [
+        {
+          "@type": "Occupation",
+          name: "Senior Software Engineer",
+          occupationLocation: { "@type": "Country", name: "Costa Rica" },
+          skills:
+            ".NET, C#, Node.js, React, React Native, TypeScript, SQL Server, PostgreSQL, MongoDB, Docker, Kubernetes, Terraform, Azure, AWS, Power Apps, SharePoint, APIs, Integraciones, Automatización de procesos (BPA), Desarrollo web y móvil, Desarrollo de ERPs a medida, Arquitectura cloud, DevOps, Infraestructura como código",
+        },
+        {
+          "@type": "Occupation",
+          name: "Contador / Fractional CFO",
+          occupationLocation: { "@type": "Country", name: "Costa Rica" },
+          skills:
+            "NIIF para PYMES, IVA, Impuesto sobre la Renta, Régimen Simplificado, Zonas Francas, planillas CCSS e INS, facturación electrónica, costeo, importaciones, presupuestos, control financiero, planificación fiscal, contabilidad corporativa, análisis de riesgo, tableros gerenciales, flujo de caja, contabilidad para PYMES, contabilidad para emprendedores, contabilidad para Zonas Francas, contabilidad para Régimen Simplificado",
+        },
+      ],
+      alumniOf: [
+        {
+          "@type": "EducationalOrganization",
+          name: "IPEC",
+          description: "Técnico Medio en Contabilidad y Finanzas",
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          name: "Universidad Cenfotec",
+          description: "Técnico en Diseño y Desarrollo Web",
+        },
+      ],
+      knowsLanguage: ["es", "en"],
+      knowsAbout: [
+        "Desarrollo de ERP a medida",
+        "Software contable",
+        "Facturación electrónica Costa Rica",
+        "Automatización de procesos (BPA)",
+        "Integración de sistemas y APIs",
+        "Arquitectura cloud en Azure y AWS",
+        "Infraestructura como código (Terraform)",
+        "Desarrollo web y móvil",
+        ".NET y C#",
+        "React y React Native",
+        "NIIF para PYMES",
+        "Declaración de IVA y Renta",
+        "Régimen Simplificado",
+        "Zonas Francas",
+        "Planillas CCSS e INS",
+        "Planificación fiscal",
+        "Fractional CFO",
+        "Presupuestos y control financiero",
+        "Costeo e importaciones",
+        "QuickBooks Online",
+        "Odoo",
+        "Power Apps y SharePoint",
+        "Transformación digital de PYMES",
+      ],
+      sameAs: [
         "https://www.linkedin.com/in/danielcarce",
-        "https://www.instagram.com/30thopps"
+        "https://www.instagram.com/30thopps",
       ],
-      "knowsAbout": [
-        "Fractional CFO",
-        "Planificación de Impuestos",
-        "Presupuestos y Control Financiero",
-        "Análisis Financieros",
-        "Análisis Contables",
-        "Revisiones de Infraestructura Tecnológica",
-        "Desarrollo de Software a Medida",
-        "Desarrollo de Aplicaciones Móviles y Web",
-        "Sistemas de Escritorio y Cloud",
-        "Integración de Sistemas y APIs",
-        "Automatización de Procesos (BPA)",
-        "Optimización de Flujos de Trabajo",
-        "Contabilidad Financiera y Gerencial",
-        "Transformación Digital"
-      ],
-      "worksFor": {
-        "@id": "https://www.danielcarce.com/#service"
-      }
+      worksFor: { "@id": "https://www.danielcarce.com/#service" },
     },
     {
       "@type": "ProfessionalService",
       "@id": "https://www.danielcarce.com/#service",
-      "name": "Daniel Software & Finance",
-      "alternateName": [
-        "Daniel Arce - Consultoría Tecnológica y Contable",
-        "Daniel Arce Software & Contabilidad"
+      additionalType: [
+        "https://schema.org/AccountingService",
+        "https://schema.org/Organization",
       ],
-      "url": "https://www.danielcarce.com",
-      "image": "https://danielcarce.com/og-image.png",
-      "logo": "https://www.danielcarce.com/favicon-32x32.png", 
-      "telephone": ["+50664857937", "+50686813736"],
-      "priceRange": "$$",
-      "founder": { 
-        "@id": "https://www.danielcarce.com/#person" 
+      name: "30th Opps",
+      legalName: "30th Opps",
+      alternateName: [
+        "Daniel Software & Finanzas",
+        "Daniel Arce - Software y Contabilidad",
+        "30th Opps Software & Accounting",
+      ],
+      slogan:
+        "Software que entiende de contabilidad. Contabilidad que entiende de software.",
+      description:
+        "Despacho boutique que une ingeniería de software y contabilidad profesional. Construimos ERPs y automatizaciones a medida con cumplimiento fiscal de Costa Rica incorporado desde el diseño, y operamos como Fractional CFO para PYMES.",
+      url: "https://www.danielcarce.com",
+      image: "https://danielcarce.com/og-image.png",
+      logo: "https://www.danielcarce.com/favicon-32x32.png",
+      email: "advices@danielcarce.com",
+      telephone: ["+50664857937", "+50686813736"],
+      priceRange: "$$",
+      foundingDate: "2021-01",
+      founder: { "@id": "https://www.danielcarce.com/#person" },
+      employee: { "@id": "https://www.danielcarce.com/#person" },
+      knowsLanguage: ["es", "en"],
+      currenciesAccepted: "CRC, USD",
+      paymentAccepted: "Transferencia bancaria, SINPE Móvil",
+      sameAs: [
+        "https://www.google.com/search?kgmid=%2Fg%2F11zx4vyp7n",
+        "https://www.linkedin.com/in/danielcarce",
+        "https://www.instagram.com/30thopps",
+      ],
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Heredia",
+        addressRegion: "Heredia",
+        addressCountry: "CR",
       },
-      "sameAs": [
-        "https://www.google.com/search?kgmid=%2Fg%2F11zx4vyp7n"
+      geo: {
+        "@type": "GeoCoordinates",
+        latitude: 9.9988,
+        longitude: -84.1165,
+      },
+      areaServed: [
+        { "@type": "Country", name: "Costa Rica" },
+        { "@type": "AdministrativeArea", name: "Gran Área Metropolitana" },
+        { "@type": "AdministrativeArea", name: "Heredia" },
       ],
-      "contactPoint": [
+      audience: {
+        "@type": "BusinessAudience",
+        audienceType:
+          "PYMES, emprendedores y empresas en Régimen Simplificado, régimen general y Zonas Francas",
+        geographicArea: { "@type": "Country", name: "Costa Rica" },
+      },
+      contactPoint: [
         {
           "@type": "ContactPoint",
           "@id": "https://www.danielcarce.com/#whatsapp",
-          "telephone": "+50664857937",
-          "contactType": "WhatsApp",
-          "availableLanguage": ["Spanish", "English"]
+          telephone: "+50664857937",
+          contactType: "sales",
+          description: "WhatsApp: cotizaciones y consultas",
+          availableLanguage: ["Spanish", "English"],
+          areaServed: "CR",
         },
         {
           "@type": "ContactPoint",
           "@id": "https://www.danielcarce.com/#phone",
-          "telephone": "+50686813736",
-          "contactType": "customer service",
-          "description": "Llamadas telefónicas",
-          "availableLanguage": ["Spanish", "English"]
-        }
+          telephone: "+50686813736",
+          contactType: "customer service",
+          description: "Llamadas telefónicas",
+          availableLanguage: ["Spanish", "English"],
+          areaServed: "CR",
+        },
+        {
+          "@type": "ContactPoint",
+          "@id": "https://www.danielcarce.com/#email",
+          email: "advices@danielcarce.com",
+          contactType: "customer support",
+          availableLanguage: ["Spanish", "English"],
+        },
       ],
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Heredia centro",
-        "addressLocality": "Heredia",
-        "addressRegion": "Heredia",
-        "postalCode": "40101",
-        "addressCountry": "CR"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 9.9988,
-        "longitude": -84.1165
-      },
-      "areaServed": {
-        "@type": "Country",
-        "name": "Costa Rica"
-      },
-      "openingHoursSpecification": {
+      openingHoursSpecification: {
         "@type": "OpeningHoursSpecification",
-        "dayOfWeek": [
-          "Monday",
-          "Tuesday",
-          "Wednesday",
-          "Thursday",
-          "Friday"
-        ],
-        "opens": "09:00",
-        "closes": "17:00"
+        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        opens: "09:00",
+        closes: "17:00",
       },
-      "offers": [
+      makesOffer: [
+        { "@id": "https://www.danielcarce.com/#svc-erp-fiscal" },
+        { "@id": "https://www.danielcarce.com/#svc-automatizacion" },
+        { "@id": "https://www.danielcarce.com/#svc-fcfo" },
+        { "@id": "https://www.danielcarce.com/#svc-fiscal" },
+        { "@id": "https://www.danielcarce.com/#svc-infra" },
+        { "@id": "https://www.danielcarce.com/#svc-planillas" },
+      ],
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: "Servicios de Software, Contabilidad y Finanzas",
+        itemListElement: [
+          {
+            "@type": "OfferCatalog",
+            name: "Soluciones híbridas: Software + Contabilidad",
+            itemListElement: [
+              {
+                "@type": "Offer",
+                itemOffered: {
+                  "@id": "https://www.danielcarce.com/#svc-erp-fiscal",
+                },
+              },
+              {
+                "@type": "Offer",
+                itemOffered: {
+                  "@id": "https://www.danielcarce.com/#svc-automatizacion",
+                },
+              },
+            ],
+          },
+          {
+            "@type": "OfferCatalog",
+            name: "Contabilidad y Finanzas",
+            itemListElement: [
+              {
+                "@type": "Offer",
+                itemOffered: { "@id": "https://www.danielcarce.com/#svc-fcfo" },
+              },
+              {
+                "@type": "Offer",
+                itemOffered: {
+                  "@id": "https://www.danielcarce.com/#svc-fiscal",
+                },
+              },
+              {
+                "@type": "Offer",
+                itemOffered: {
+                  "@id": "https://www.danielcarce.com/#svc-planillas",
+                },
+              },
+            ],
+          },
+          {
+            "@type": "OfferCatalog",
+            name: "Ingeniería de Software e Infraestructura",
+            itemListElement: [
+              {
+                "@type": "Offer",
+                itemOffered: {
+                  "@id": "https://www.danielcarce.com/#svc-infra",
+                },
+              },
+            ],
+          },
+        ],
+      },
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.danielcarce.com/#svc-erp-fiscal",
+      serviceType: "Desarrollo de ERP y software contable a medida",
+      name: "ERP y Software Contable a Medida con Cumplimiento Fiscal de Costa Rica",
+      description:
+        "Sistemas ERP (contable, RR.HH., Régimen Simplificado y a medida) diseñados por un contador y construidos por un ingeniero: facturación electrónica, IVA, renta, planillas CCSS/INS y NIIF integrados desde el modelo de datos, desplegados en la nube con infraestructura como código.",
+      provider: { "@id": "https://www.danielcarce.com/#service" },
+      areaServed: { "@type": "Country", name: "Costa Rica" },
+      audience: {
+        "@type": "BusinessAudience",
+        audienceType: "PYMES costarricenses",
+      },
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.danielcarce.com/#svc-automatizacion",
+      serviceType: "Automatización de procesos contables y administrativos",
+      name: "Automatización de Procesos (BPA) Contables y Administrativos",
+      description:
+        "Eliminación de trabajo manual en cuentas por cobrar y pagar, conciliaciones, cálculo de planillas, costeo de importaciones y reportes, mediante integraciones, APIs, Power Apps, SharePoint y desarrollo a medida.",
+      provider: { "@id": "https://www.danielcarce.com/#service" },
+      areaServed: { "@type": "Country", name: "Costa Rica" },
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.danielcarce.com/#svc-fcfo",
+      serviceType: "Fractional CFO",
+      name: "Fractional CFO para PYMES",
+      description:
+        "Dirección financiera externa: presupuestos, flujo de caja, análisis financiero, control de costos y tableros gerenciales para tomar decisiones con datos, sin el costo de un CFO de tiempo completo.",
+      provider: { "@id": "https://www.danielcarce.com/#service" },
+      areaServed: { "@type": "Country", name: "Costa Rica" },
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.danielcarce.com/#svc-fiscal",
+      serviceType: "Contabilidad y planificación fiscal",
+      name: "Contabilidad NIIF y Planificación Fiscal",
+      description:
+        "Contabilidad bajo NIIF para PYMES, declaraciones de IVA y renta, Régimen Simplificado, régimen general y Zonas Francas, con estrategia tributaria para reducir riesgo y carga fiscal dentro de la ley.",
+      provider: { "@id": "https://www.danielcarce.com/#service" },
+      areaServed: { "@type": "Country", name: "Costa Rica" },
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.danielcarce.com/#svc-planillas",
+      serviceType: "Planillas y cargas sociales",
+      name: "Planillas, CCSS, INS y Cesantías",
+      description:
+        "Cálculo y control de planillas, cargas sociales CCSS e INS, cesantías y obligaciones laborales, con herramientas que reducen errores y tiempo de cierre.",
+      provider: { "@id": "https://www.danielcarce.com/#service" },
+      areaServed: { "@type": "Country", name: "Costa Rica" },
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.danielcarce.com/#svc-infra",
+      serviceType: "Arquitectura cloud e infraestructura",
+      name: "Arquitectura Cloud, DevOps y Revisión de Infraestructura",
+      description:
+        "Auditoría y diseño de arquitecturas en Azure y AWS con Docker, Kubernetes y Terraform: seguridad, escalabilidad, costos controlados y despliegues reproducibles.",
+      provider: { "@id": "https://www.danielcarce.com/#service" },
+      areaServed: { "@type": "Country", name: "Costa Rica" },
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.danielcarce.com/#faq",
+      mainEntity: [
         {
-          "@type": "Service",
-          "name": "Fractional CFO y Análisis Financieros",
-          "description": "Dirección financiera externa, análisis financieros profundos, control de presupuestos y toma de decisiones gerenciales basadas en datos."
+          "@type": "Question",
+          name: "¿Por qué contratar a un Software Engineer que también es Contador?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Porque el sistema se diseña entendiendo la norma. Un desarrollador sin formación contable construye pantallas; un contador sin formación técnica depende de terceros. Con ambos perfiles en una sola persona, la facturación electrónica, el IVA, las planillas y las NIIF quedan correctos desde el diseño, sin traducciones ni malentendidos entre áreas.",
+          },
         },
         {
-          "@type": "Service",
-          "name": "Planificación de Impuestos y Contabilidad",
-          "description": "Estrategia fiscal, cumplimiento tributario adaptado a Costa Rica y análisis contables rigurosos para PYMES."
+          "@type": "Question",
+          name: "¿Desarrollan ERPs a la medida para Costa Rica?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Sí. Desarrollamos ERPs contables, de recursos humanos, para Régimen Simplificado y soluciones a medida, adaptados a Hacienda, CCSS e INS, y desplegados en la nube.",
+          },
         },
         {
-          "@type": "Service",
-          "name": "Revisiones de Infraestructura Tecnológica",
-          "description": "Auditoría y evaluación de arquitecturas de software, sistemas y servidores para garantizar seguridad, escalabilidad y eficiencia."
+          "@type": "Question",
+          name: "¿Qué es un Fractional CFO y cuándo lo necesita mi PYME?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Es un director financiero externo y por horas. Lo necesita una PYME que ya factura y crece pero aún no justifica un CFO de tiempo completo: presupuestos, flujo de caja, análisis de márgenes y decisiones de inversión con datos.",
+          },
         },
         {
-          "@type": "Service",
-          "name": "Desarrollo de Software y Automatización (BPA)",
-          "description": "Creación de aplicaciones a medida, sistemas web/cloud y automatización de procesos operativos para negocios."
-        }
-      ]
-    }
-  ]
+          "@type": "Question",
+          name: "¿Atienden empresas en Régimen Simplificado, régimen general y Zonas Francas?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Sí. Trabajamos con los tres esquemas, tanto en contabilidad y declaraciones como en el software que los soporta.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "¿Pueden automatizar mi contabilidad actual sin cambiar de sistema?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "En muchos casos sí. Se integran herramientas como QuickBooks Online, Odoo, Excel, Power Apps y SharePoint mediante APIs y automatizaciones, para reducir trabajo manual sin una migración completa.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "¿Cómo solicito una cotización?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Escriba por WhatsApp al +506 6485 7937, llame al +506 8681 3736 o envíe un correo a advices@danielcarce.com con una breve descripción de su negocio y lo que necesita resolver.",
+          },
+        },
+      ],
+    },
+  ],
 };
 ---
 
 <html lang="es">
   <head>
     <meta charset="utf-8" />
-    <link rel="canonical" href="https://www.danielcarce.com"/>
-    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://www.danielcarce.com" />
+    <meta name="robots" content="index, follow"/>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <script type="application/ld+json" set:html={JSON.stringify(schema)} />
     <meta
-  property="og:image"
-  content="https://www.danielcarce.com/og-image.png"
-/>
+      property="og:image"
+      content="https://www.danielcarce.com/og-image.png"
+    />
 
-<meta
-  property="og:image:secure_url"
-  content="https://www.danielcarce.com/og-image.png"
-/>
+    <meta
+      property="og:image:secure_url"
+      content="https://www.danielcarce.com/og-image.png"
+    />
 
-<meta property="og:image:type" content="image/png" />
-<meta property="og:image:width" content="1200" />
-<meta property="og:image:height" content="630" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <title>
       Soluciones Contables Financieras y de Software Para Pymes | Daniel Arce
     </title>
@@ -206,7 +460,7 @@ const schema = {
     <meta name="twitter:url" content="https://www.danielcarce.com/" />
     <meta
       name="twitter:title"
-      content="Soluciones Contables Financieras y de Software Para Costa Rica | Daniel Arce" 
+      content="Soluciones Contables Financieras y de Software Para Costa Rica | Daniel Arce"
     />
     <meta
       name="twitter:description"
@@ -216,13 +470,14 @@ const schema = {
   </head>
   <body>
     <!-- Google Tag Manager (noscript) -->
-    <noscript
-      ><iframe
+    <noscript>
+      <iframe
         src="https://www.googletagmanager.com/ns.html?id=GTM-K6TKKCBL"
         height="0"
         width="0"
-        style="display:none;visibility:hidden"></iframe></noscript
-    >
+        style="display:none;visibility:hidden"
+      ></iframe>
+    </noscript>
     <!-- End Google Tag Manager (noscript) -->
     <PageHeader companyName="Daniel Arce" />
     <main>
