@@ -11,6 +11,7 @@ slug: "Lo-que-se-viene-2027"
 # ¿Qué esperar para este 2027 en Costa Rica a nivel tributario y contable?
 
 Este 2027 viene cargado de tareas pendientes para las empresas: desde el cierre fiscal, actualizaciones en normativa y procedimientos, hasta nuevas obligaciones.
+![Guía tributaria y contable 2027 en Costa Rica](/images/GuiaContableTributaria2027.png)
 
 ## 1. REGISTRO DE NÚMEROS DE TELÉFONO DE SINPE MÓVIL EN EL REGISTRO ÚNICO TRIBUTARIO (RUT)
 
@@ -99,7 +100,7 @@ Dos años pueden parecer mucho tiempo, pero cuando hablamos de adaptar procesos 
 [Resolución MH-DGT-RES-0045-2026: Prórroga hasta el 1 de enero de 2029][8]
 
 ---
-![Guía tributaria y contable 2027 en Costa Rica](/images/GuiaContableTributaria2027.png)
+
 ## CONCLUSIÓN
 
 2027 no solamente representa un nuevo año fiscal, sino también una oportunidad para que las empresas revisen sus procesos, actualicen sus sistemas y fortalezcan sus controles contables y tributarios.
