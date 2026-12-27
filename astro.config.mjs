@@ -8,8 +8,11 @@ import sitemap from '@astrojs/sitemap';
 export default defineConfig({
   output: 'server',
   adapter:vercel(),
+  i18n: {
+    locales: ["es", "en"],
+    defaultLocale: "es",
+  },
   site:'https://danielcarce.com',
-
   vite: {
     plugins: [tailwindcss(), compression({
         algorithm: "gzip",
@@ -21,7 +24,6 @@ export default defineConfig({
         ext: ".br",
       }) ]
   },
-
   integrations: [sitemap({
     entryLimit: 10000,
     
