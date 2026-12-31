@@ -2,7 +2,7 @@
 title: "Precios de Transferencia Según La Normativa de Ministerio de Hacienda Costa Rica y OCDE"
 date: 2026-06-15
 author: "Daniel Arce"
-description: "Precios de Transferencia para partes relacionadas, zonas grancas y grandes contribuyentes."
+description: "Precios de Transferencia para partes relacionadas, zonas francas y grandes contribuyentes."
 keywords: ["precios transferencia cr"]
 category: "Articulo de Contabilidad"
 slug: "Precios-Transferencia-CR"
